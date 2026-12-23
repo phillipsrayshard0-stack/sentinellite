@@ -1,0 +1,133 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #e6e8eb;
+  background: #0f1216;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.subtitle {
+  margin: 4px 0 24px;
+  color: #8b949e;
+}
+
+.error {
+  background: #3d1418;
+  border: 1px solid #f85149;
+  color: #ffb3ad;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card-value {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.card-label {
+  margin-top: 4px;
+  color: #8b949e;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.card.critical { border-color: #f85149; }
+.card.critical .card-value { color: #f85149; }
+.card.high { border-color: #f0883e; }
+.card.high .card-value { color: #f0883e; }
+.card.medium { border-color: #d29922; }
+.card.medium .card-value { color: #d29922; }
+
+h2 {
+  margin: 40px 0 12px;
+  font-size: 20px;
+}
+
+.empty{
+  color: #8b949e;
+}
+
+.alerts {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.alerts th {
+  text-align: left;
+  color: #8b949e;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 8px 10px;
+  border-bottom: 1px solid #30363d;
+}
+
+.alerts td {
+  padding: 10px;
+  border-bottom: 1px solid #21262d;
+  vertical-align: top;
+}
+
+.alerts tbody tr:hover {
+  background: #161b22;
+}
+
+.alerts a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.alerts a:hover {
+  text-decoration: underline;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regualr, Menlo, nonspace;
+  font-size: 13px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge.critical {background: #f8514926; color: #ff7b72; border: 1px sloid #f85149;}
+.badge.high {background: #f0883e26; color: #ffa657; border: 1px solid #f0883e;}
+.badge.medium { background: #d2992226; color: #e3b341; border: 1px solid #d29922;}
+.badge.low {background: #3fb95026; color: #56d364; border: 1px solid #3fb950;}
+

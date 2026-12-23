@@ -1,0 +1,25 @@
+brute_force:
+  enabled: true
+  severity: high
+  threshold: 5
+  window_minutes: 5
+  mitre: T1110
+
+successful_brute_force:
+  enabled: true
+  severity: critical
+  threshold: 5
+  lookback_minutes: 30
+  mitre: T1110
+
+privilege_escalation:
+  enabled: true
+  denied_severity: high
+  denied_sensitive_severity: critical
+  allowed_sensitive_severity: medium
+  mitre: T1548.003
+  sensitive_files:
+  - /etc/shadow
+  - /etc/sudoers
+  - /etc/passwd
+  - /root/.ssh

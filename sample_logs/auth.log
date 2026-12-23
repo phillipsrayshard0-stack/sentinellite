@@ -1,0 +1,17 @@
+Nov  4 10:00:01 web01 sshd[1201]: Accepted publickey for alice from 192.168.1.10 port 52344 ssh2
+Nov  4 10:02:13 web01 sshd[1210]: Failed password for root from 203.0.113.45 port 40122 ssh2
+Nov  4 10:02:15 web01 sshd[1210]: Failed password for root from 203.0.113.45 port 40123 ssh2
+Nov  4 10:02:17 web01 sshd[1210]: Failed password for root from 203.0.113.45 port 40124 ssh2
+Nov  4 10:02:19 web01 sshd[1211]: Failed password for invalid user admin from 203.0.113.45 port 40125 ssh2
+Nov  4 10:02:21 web01 sshd[1211]: Failed password for invalid user test from 203.0.113.45 port 40126 ssh2
+Nov  4 10:02:23 web01 sshd[1212]: Failed password for invalid user oracle from 203.0.113.45 port 40127 ssh2
+Nov  4 10:05:40 web01 sshd[1220]: Failed password for bob from 192.168.1.22 port 51000 ssh2
+Nov  4 10:05:52 web01 sshd[1221]: Accepted password for bob from 192.168.1.22 port 51001 ssh2
+Nov  4 10:10:05 web01 sshd[1230]: Invalid user guest from 198.51.100.7 port 33210
+Nov  4 10:10:09 web01 sshd[1231]: Failed password for invalid user guest from 198.51.100.7 port 33211 ssh2
+Nov  4 10:12:30 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Nov  4 10:14:02 web01 sudo:    bob : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Nov  4 10:20:44 web01 sshd[1240]: Failed password for root from 203.0.113.45 port 40200 ssh2
+Nov  4 10:20:46 web01 sshd[1240]: Accepted password for root from 203.0.113.45 port 40201 ssh2
+Nov  4 10:25:10 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/vim /etc/sudoers
+Nov  4 10:30:00 web01 CRON[999]: session opened for user root

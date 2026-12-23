@@ -1,0 +1,18 @@
+# Secrets: never upload these
+.env
+*.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+
+# Databases (they contain collected data)
+*.db
+
+# JavaScript
+node_modules/
+dist/
+
+# Mac junk files
+.DS_Store
